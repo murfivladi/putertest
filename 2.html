@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h1>🖼 Puter.js — Генерация изображения</h1>
+
+    <script src="https://js.puter.com/v2/"></script>
+    <script>
+        puter.ai.txt2img("космическая станция на фоне заката", { model: "gpt-image-1" })
+            .then(imgEl => {
+                document.body.appendChild(imgEl);
+            })
+            .catch(console.error);
+    </script>
+</body>
+</html>
