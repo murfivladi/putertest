@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Puter Chat Demo</title>
+</head>
+<body>
+    <h1>📬 Puter.js — Chat Example</h1>
+
+    <script src="https://js.puter.com/v2/"></script>
+    <script>
+        // Простой запрос к модели
+        puter.ai.chat("Расскажи анекдот про программистов", { model: "gpt-5-nano" })
+            .then(response => {
+                puter.print("<pre>" + response + "</pre>");
+            })
+            .catch(err => {
+                console.error("Ошибка:", err);
+                puter.print("Произошла ошибка 😕");
+            });
+    </script>
+</body>
+</html>
